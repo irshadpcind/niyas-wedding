@@ -1510,6 +1510,45 @@ footer {
   }
 }
 
+@media (min-width: 900px) {
+  .hero-full-photo {
+    overflow: hidden;
+    background: #d7b371;
+  }
+
+  .hero-full-photo::before {
+    position: absolute;
+    inset: -42px;
+    background: url("/images/niyas-salha.jpg") center 44% / cover no-repeat;
+    content: "";
+    filter: blur(28px) saturate(0.78);
+    opacity: 0.92;
+    transform: scale(1.08);
+  }
+
+  .hero .hero-image {
+    z-index: 1;
+    object-fit: contain;
+    object-position: center;
+    filter: drop-shadow(0 0 38px rgba(39, 10, 71, 0.34));
+  }
+
+  .hero-photo-shade {
+    background:
+      radial-gradient(circle at center, transparent 24%, rgba(39, 10, 71, 0.18) 62%, rgba(39, 10, 71, 0.5) 100%),
+      linear-gradient(180deg, rgba(39, 10, 71, 0.2), transparent 34%, rgba(39, 10, 71, 0.76));
+  }
+
+  .hero-content {
+    max-width: min(90vw, 1100px);
+  }
+
+  .hero h1 {
+    max-width: 100%;
+    font-size: clamp(5.8rem, 8vw, 8rem);
+  }
+}
+
 @media (max-width: 390px) {
   .date-heart {
     width: 30vw;

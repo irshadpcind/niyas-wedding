@@ -40,14 +40,17 @@ export function InvitationGate() {
       <div className="gate-flower gate-flower-right" aria-hidden="true" />
       <div className="gate-content">
         <p className="tiny-caps">You&apos;re invited</p>
-        <h1>
+        <p className="gate-names">
           Niyas <span>&amp;</span> Salha
+        </p>
+        <h1 className="gate-story-title">
+          <strong>Seven</strong>
+          <span>years of love</span>
         </h1>
         <p className="gate-message">
-          <span>are getting married!</span>
+          What began quietly in our school days is now blooming into forever.
           <small>
-            Seven years of love, kept quietly between two hearts. Now our story is blooming
-            for all to see.
+            We&apos;re getting married!
           </small>
         </p>
         <button type="button" className="open-invitation-button" onClick={openInvitation}>

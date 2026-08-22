@@ -44,7 +44,7 @@ export function InvitationGate() {
           Niyas <span>&amp;</span> Salha
         </p>
         <h1 className="gate-story-title">
-          <strong>Seven</strong>
+          <strong>7</strong>
           <span>years of love</span>
         </h1>
         <p className="gate-message">

@@ -41,10 +41,11 @@ export const metadata: Metadata = {
     description: "Sunday, September 13, 2026 · 4:00 PM–7:00 PM",
     images: [
       {
-        url: "/images/niyas-salha.jpg",
-        width: 1170,
-        height: 1560,
-        alt: "Niyas and Salha",
+        url: "/images/wedding-invitation-share.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Wedding invitation for Niyas and Salha",
+        type: "image/jpeg",
       },
     ],
   },
@@ -52,7 +53,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Niyas & Salha are getting married",
     description: "Sunday, September 13, 2026 · 4:00 PM–7:00 PM",
-    images: ["/images/niyas-salha.jpg"],
+    images: ["/images/wedding-invitation-share.jpg"],
   },
 };
 

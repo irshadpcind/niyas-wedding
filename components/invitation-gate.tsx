@@ -48,7 +48,8 @@ export function InvitationGate() {
           <span lang="ml">വർഷത്തെ പ്രണയം</span>
         </h1>
         <p className="gate-message" lang="ml">
-          സ്കൂൾകാലത്ത് രഹസ്യമായി തുടങ്ങിയ നമ്മുടെ പ്രണയം, ഇന്ന് അനന്തതയിലേക്ക് പൂത്തുലയുന്നു.
+          കോഴിക്കോട് ബീച്ചിൽ വെച്ചു കണ്ടത് മുതൽ ഇതുവരെ രഹസ്യമായി കൊണ്ടുനടന്ന പ്രണയം, ഇന്ന്
+          അനന്തതയിലേക്ക് പൂത്തുലയുന്നു.
           <small lang="en">
             We&apos;re getting married!
           </small>

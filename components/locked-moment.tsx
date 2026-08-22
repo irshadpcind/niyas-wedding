@@ -23,7 +23,7 @@ export function LockedMoment() {
         type="password"
         value={password}
         onChange={(event) => setPassword(event.target.value)}
-        placeholder="Type anything..."
+        placeholder="Type secret code"
         autoComplete="off"
         spellCheck="false"
       />

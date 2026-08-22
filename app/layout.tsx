@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Allura, Cormorant_Garamond, Manrope } from "next/font/google";
+import { Allura, Cormorant_Garamond, Manrope, Noto_Serif_Malayalam } from "next/font/google";
 import "./globals.css";
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL
@@ -23,6 +23,12 @@ const allura = Allura({
   variable: "--font-script",
   subsets: ["latin"],
   weight: "400",
+});
+
+const malayalam = Noto_Serif_Malayalam({
+  variable: "--font-malayalam",
+  subsets: ["malayalam"],
+  weight: ["400", "600"],
 });
 
 export const metadata: Metadata = {
@@ -59,7 +65,9 @@ export const viewport: Viewport = {
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en">
-      <body className={`${cormorant.variable} ${manrope.variable} ${allura.variable}`}>
+      <body
+        className={`${cormorant.variable} ${manrope.variable} ${allura.variable} ${malayalam.variable}`}
+      >
         {children}
       </body>
     </html>

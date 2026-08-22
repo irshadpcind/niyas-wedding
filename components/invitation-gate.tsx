@@ -45,11 +45,11 @@ export function InvitationGate() {
         </p>
         <h1 className="gate-story-title">
           <strong>7</strong>
-          <span>years of love</span>
+          <span lang="ml">വർഷത്തെ പ്രണയം</span>
         </h1>
-        <p className="gate-message">
-          What began quietly in our school days is now blooming into forever.
-          <small>
+        <p className="gate-message" lang="ml">
+          സ്കൂൾകാലത്ത് രഹസ്യമായി തുടങ്ങിയ നമ്മുടെ പ്രണയം, ഇന്ന് അനന്തതയിലേക്ക് പൂത്തുലയുന്നു.
+          <small lang="en">
             We&apos;re getting married!
           </small>
         </p>

@@ -69,7 +69,7 @@ export function MusicPlayer() {
 
   return (
     <div className="music-control">
-      <audio ref={audioRef} src="/audio/wedding-song.mp3" autoPlay loop preload="auto" />
+      <audio ref={audioRef} src="/audio/sayyaara.mp3" autoPlay loop preload="auto" />
       <button
         type="button"
         className={playing ? "music-button is-playing" : "music-button"}

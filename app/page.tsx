@@ -144,6 +144,10 @@ export default function Home() {
           <p className="footer-date">Sunday · September 13 · 2026</p>
           <span className="footer-heart" aria-hidden="true">♥</span>
         </div>
+        <div className="wedding-credit">
+          <span>Wedding arranged with love by</span>
+          <strong>Seccru &amp; Team</strong>
+        </div>
       </footer>
     </main>
   );

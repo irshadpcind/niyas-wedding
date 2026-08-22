@@ -1043,6 +1043,20 @@ footer {
   font-style: italic;
 }
 
+.gate-message span,
+.gate-message small {
+  display: block;
+}
+
+.gate-message small {
+  max-width: 410px;
+  margin: 0.85rem auto 0;
+  color: rgba(255, 255, 255, 0.86);
+  font-size: clamp(0.9rem, 3.8vw, 1.05rem);
+  font-style: normal;
+  line-height: 1.55;
+}
+
 .open-invitation-button {
   display: inline-flex;
   min-height: 56px;

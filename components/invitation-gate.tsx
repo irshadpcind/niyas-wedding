@@ -43,9 +43,15 @@ export function InvitationGate() {
         <h1>
           Niyas <span>&amp;</span> Salha
         </h1>
-        <p className="gate-message">are getting married</p>
+        <p className="gate-message">
+          <span>are getting married!</span>
+          <small>
+            Seven years of love, kept quietly between two hearts. Now our story is blooming
+            for all to see.
+          </small>
+        </p>
         <button type="button" className="open-invitation-button" onClick={openInvitation}>
-          <span>♥</span> Open invitation <span>♥</span>
+          <span>♥</span> Open our story <span>♥</span>
         </button>
       </div>
     </div>

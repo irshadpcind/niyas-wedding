@@ -2,7 +2,6 @@
 
 import { Music2, Pause, Play } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
-import { sitePath } from "@/lib/site-path";
 
 export function MusicPlayer() {
   const audioRef = useRef<HTMLAudioElement>(null);
@@ -70,13 +69,7 @@ export function MusicPlayer() {
 
   return (
     <div className="music-control">
-      <audio
-        ref={audioRef}
-        src={sitePath("/audio/wedding-song.mp3")}
-        autoPlay
-        loop
-        preload="auto"
-      />
+      <audio ref={audioRef} src="/audio/wedding-song.mp3" autoPlay loop preload="auto" />
       <button
         type="button"
         className={playing ? "music-button is-playing" : "music-button"}

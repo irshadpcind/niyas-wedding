@@ -7,7 +7,6 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL
   : process.env.VERCEL_PROJECT_PRODUCTION_URL
     ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
     : "http://localhost:3000";
-const socialImage = `${siteUrl.replace(/\/$/, "")}/images/niyas-salha.jpg`;
 
 const cormorant = Cormorant_Garamond({
   variable: "--font-serif",
@@ -36,7 +35,7 @@ export const metadata: Metadata = {
     description: "Sunday, September 13, 2026 · 4:00 PM–7:00 PM",
     images: [
       {
-        url: socialImage,
+        url: "/images/niyas-salha.jpg",
         width: 1170,
         height: 1560,
         alt: "Niyas and Salha",
@@ -47,7 +46,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Niyas & Salha are getting married",
     description: "Sunday, September 13, 2026 · 4:00 PM–7:00 PM",
-    images: [socialImage],
+    images: ["/images/niyas-salha.jpg"],
   },
 };
 

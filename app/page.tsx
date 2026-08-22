@@ -7,14 +7,13 @@ import { LockedMoment } from "@/components/locked-moment";
 import { MusicPlayer } from "@/components/music-player";
 import { Reveal } from "@/components/reveal";
 import { TapBursts } from "@/components/tap-bursts";
-import { sitePath } from "@/lib/site-path";
 
 const mapsUrl = "https://www.google.com/maps/dir/?api=1&destination=11.18177,76.03306";
 
 function FloralCorner({ className }: { className: string }) {
   return (
     <div className={`floral-corner ${className}`} aria-hidden="true">
-      <Image src={sitePath("/images/floral-card.svg")} alt="" width={750} height={500} />
+      <Image src="/images/floral-card.svg" alt="" width={750} height={500} />
     </div>
   );
 }
@@ -29,7 +28,7 @@ export default function Home() {
       <section className="hero" id="invitation" aria-labelledby="hero-title">
         <div className="hero-full-photo" aria-hidden="true">
           <Image
-            src={sitePath("/images/niyas-salha.jpg")}
+            src="/images/niyas-salha.jpg"
             alt=""
             fill
             preload
@@ -67,7 +66,7 @@ export default function Home() {
         </Reveal>
 
         <Reveal delay={0.2}>
-          <a className="pill-button pink-button" href={sitePath("/niyas-salha-wedding.ics")}>
+          <a className="pill-button pink-button" href="/niyas-salha-wedding.ics">
             <CalendarPlus aria-hidden="true" size={17} /> Add to my calendar
           </a>
         </Reveal>

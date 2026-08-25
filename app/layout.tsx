@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Allura, Cormorant_Garamond, Manrope, Noto_Serif_Malayalam } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL
@@ -70,6 +71,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         className={`${cormorant.variable} ${manrope.variable} ${allura.variable} ${malayalam.variable}`}
       >
         {children}
+        <Analytics />
       </body>
     </html>
   );
